@@ -17,7 +17,7 @@ This week:
 Trouble shoot hardware/fix  
 
 Additional notes:    
-
+None  
 ## Week of 11/15/2017 to 11/21/2017
 Last week:  
 Solder LED planes into LED cube - Done   
