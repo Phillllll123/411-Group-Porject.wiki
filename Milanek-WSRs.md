@@ -3,7 +3,15 @@
 ## Week of 11/22/2017 to 11/28/2017
 
 ## Week of 11/15/2017 to 11/21/2017
+Last week:  
+Solder LED planes into LED cube - Done   
+Test LED cube - Done  
 
+This week:  
+Assist as needed  
+
+Additional Notes:  
+None
 
 ## Week of 11/8/2017 to 11/14/2017
 Last week:  
