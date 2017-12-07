@@ -1,4 +1,5 @@
-Week of (10/22 - 10/28):
+Weekly Reports:
+Week of (10/25 - 10/31):
 - Purchase: LEDs, NES controller, PIC32, Microstick ii, IC’s
 
 Week of (11/8 - 11/14):
